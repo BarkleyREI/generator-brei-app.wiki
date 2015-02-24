@@ -6,7 +6,7 @@ Fork the repo to your own Github account, make your changes there, and send a pu
 
 ### Pull Requests
 
-Anyone can approve a pull request. 
+Anyone can approve a pull request. It is suggested that you get someone else to approve your own pull requests, but if nobody obliges after 24 hours, feel free to approve it yourself. 
 
 Just review the contribution, checking for obvious errors or room for improvement. If it seems fine, approve it!
 
