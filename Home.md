@@ -30,7 +30,7 @@ When you fix an issue, increment a patch version (0.0.x)
 
 When a milestone is complete, increment a minor version (0.x.0)
 
-A major version (x.0.0) is incremented when a significant portion of the actual generator is rewritten, not just the app/ directory.
+A major version (x.0.0) is incremented when a significant portion of the actual generator is rewritten, not just the app/ directory. If it is agreed upon by the developers that enough has changed to merit a major version, it can be incremented.
 
 ## Publishing to NPM
 To publish to NPM, check out the repo from the BarkleyREI account, CD to the directory in terminal (or other program), and do "npm publish".
