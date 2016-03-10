@@ -5,7 +5,7 @@
 Fork the repo to your own Github account, make your changes there, and send a pull request.
 
 ## 30k Foot View
-The project is curated by [Milestones](https://github.com/BarkleyREI/generator-brei-app/milestones). Each milestone has a set of issues associated with it. Each issue created, whether it be for a bug, enhancement, or new feature will be assigned to a milestone. 
+The project is curated by [Milestones](https://github.com/BarkleyREI/generator-brei-app/milestones). Each milestone has a set of issues associated with it. Each issue created, whether it be for a bug, enhancement, or new feature will be assigned to a milestone. Patch versions may have a separate milestone for them.
 
 **Example:** If you are working on an issue assigned to the 1.2.0 milestone, and the current app version is 1.1.5, your pull request must have it's version as 1.1.6 in the `package.json`. When every issue in a milestone is completed the project's version will be upgraded to 1.2.0. 
 
